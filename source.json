@@ -1,13 +1,42 @@
 {
     "name": "Adam's Source",
     "subtitle": "Apps by Adam Grushan.",
-    "description": "Welcome to Adam's Source! Here you'll find my apps, starting with Museum Companion, an audio guide that recognizes the artwork you point your iPhone at.",
+    "description": "Welcome to Adam's Source! Here you'll find my apps, starting with Artroom, where you curate a room of the art you love.",
     "website": "https://github.com/adamgrushan/altstore-source",
     "tintColor": "#F4B02E",
     "featuredApps": [
+        "com.adamgrushan.artroom",
         "com.adamgrushan.MuseumCompanion"
     ],
     "apps": [
+        {
+            "name": "Artroom",
+            "bundleIdentifier": "com.adamgrushan.artroom",
+            "developerName": "Adam Grushan",
+            "subtitle": "Curate a room of the art you love.",
+            "localizedDescription": "Curate a room of the art you love, and visit everyone else's.\n\nPoint your iPhone at an artwork and Artroom names it and tells you about it in your headphones. It knows more than 577,000 works from 554 museums, and recognizes them on your phone.\n\n• Collect works by identifying them at the museum where they hang\n• See the works in your Artroom at their real size on a gallery wall\n• Write your own interpretations\n• Follow people and see what they collect\n• Explore works, artists and museums\n• Ask follow-up questions about the artwork in front of you\n\nYou'll need to create an account. Written narrations and follow-up questions need Apple Intelligence; without it, the app reads the museum's texts. The app is about 1 GB, and the first launch downloads a voice for narration.\n\nArtroom was called Museum Companion. It installs as a separate app.\n\nRequires an iPhone with iOS 26 or later.",
+            "iconURL": "https://raw.githubusercontent.com/adamgrushan/altstore-source/main/artroom/icon.png",
+            "tintColor": "#D0342C",
+            "category": "entertainment",
+            "versions": [
+                {
+                    "version": "0.1",
+                    "buildVersion": "1",
+                    "date": "2026-12-25",
+                    "size": 958746195,
+                    "downloadURL": "https://github.com/adamgrushan/altstore-source/releases/download/artroom-v0.1/Artroom.ipa",
+                    "localizedDescription": "First release as Artroom, formerly Museum Companion.",
+                    "minOSVersion": "26.0"
+                }
+            ],
+            "appPermissions": {
+                "entitlements": [],
+                "privacy": {
+                    "NSCameraUsageDescription": "Artroom uses the camera to recognize the artwork you point it at.",
+                    "NSLocationWhenInUseUsageDescription": "When you identify a work, Artroom checks if you're at the museum where it hangs. If you are, you collect it."
+                }
+            }
+        },
         {
             "name": "Museum Companion",
             "bundleIdentifier": "com.adamgrushan.MuseumCompanion",
