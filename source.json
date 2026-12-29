@@ -1,7 +1,7 @@
 {
     "name": "Adam's Source",
     "subtitle": "Apps by Adam Grushan.",
-    "description": "Welcome to Adam's Source! Here you'll find my apps, starting with Artroom, where you curate a room of the art you love.",
+    "description": "Welcome to Adam's Source! Here you'll find my apps, starting with Artroom: curate a room of the art you love, and visit everyone else's.",
     "website": "https://github.com/adamgrushan/altstore-source",
     "tintColor": "#F4B02E",
     "featuredApps": [
@@ -14,11 +14,20 @@
             "bundleIdentifier": "com.adamgrushan.artroom",
             "developerName": "Adam Grushan",
             "subtitle": "Curate a room of the art you love.",
-            "localizedDescription": "Curate a room of the art you love, and visit everyone else's.\n\nPoint your iPhone at an artwork and Artroom names it and tells you about it in your headphones. It knows more than 577,000 works from 554 museums, and recognizes them on your phone.\n\n• Collect works by identifying them at the museum where they hang\n• See the works in your Artroom at their real size on a gallery wall\n• Write your own interpretations\n• Follow people and see what they collect\n• Explore works, artists and museums\n• Ask follow-up questions about the artwork in front of you\n\nYou'll need to create an account. Written narrations and follow-up questions need Apple Intelligence; without it, the app reads the museum's texts. The app is about 1 GB, and the first launch downloads a voice for narration.\n\nArtroom was called Museum Companion. It installs as a separate app.\n\nRequires an iPhone with iOS 26 or later.",
+            "localizedDescription": "Curate a room of the art you love, and visit everyone else's.\n\nYour Artroom is a room of your own: one wall, hung with the art you love. You choose what goes on it and where it hangs.\n\n• Hang your art. Add works you like or collect, from more than 700,000 at 590 museums.\n• Arrange it. Press and hold a work, then drag it around. Pick a wall color to go with it.\n• View at scale. See your works at their true size, side by side on a gallery wall.\n• Write your interpretation. Say what you see in a work, and share it or keep it to yourself.\n• Visit other Artrooms. Follow people, and see what they like, collect and write.\n\nCollecting is one part of curating. When you're at a museum, identify a work with your camera. If it hangs there, you collect it: it gets a red dot, and your photo goes behind it. Then hang it in your Artroom, if you like.\n\nYou'll need to create an account.",
             "iconURL": "https://raw.githubusercontent.com/adamgrushan/altstore-source/main/artroom/icon.png",
             "tintColor": "#D0342C",
             "category": "entertainment",
             "versions": [
+                {
+                    "version": "0.2",
+                    "buildVersion": "2",
+                    "date": "2026-12-29",
+                    "size": 1154520424,
+                    "downloadURL": "https://github.com/adamgrushan/altstore-source/releases/download/artroom-v0.2/Artroom.ipa",
+                    "localizedDescription": "Your Artroom is now one wall that you arrange yourself.\n\n• Hang works you like or collect, then press and hold one to drag it around\n• Pinch to zoom in and look around, in your Artroom and everyone else's\n• Works are hung in front of you when you identify them, with your photo behind the ones you collect\n• When someone opens a work you collected from your Artroom, they see your photo of it\n• More than 130,000 new works, with 590 museums in all\n• New descriptions for more than 5,700 works, with their sources. They replace the ones written on your iPhone, and asking questions about a work is gone.\n• Sharper images on the wall, and zoom up to 10x\n• The camera has zoom, and Photo and Scan work like Apple's Camera\n• A new walkthrough when you sign up\n• Artroom opens to your last tab, or always to the camera if you turn that on in Settings\n• Music keeps playing when you open Artroom\n• Many fixes\n\nPlease update: version 0.1 no longer saves to your account.",
+                    "minOSVersion": "26.0"
+                },
                 {
                     "version": "0.1",
                     "buildVersion": "1",
@@ -32,8 +41,8 @@
             "appPermissions": {
                 "entitlements": [],
                 "privacy": {
-                    "NSCameraUsageDescription": "Artroom uses the camera to recognize the artwork you point it at.",
-                    "NSLocationWhenInUseUsageDescription": "When you identify a work, Artroom checks if you're at the museum where it hangs. If you are, you collect it."
+                    "NSCameraUsageDescription": "Artroom uses the camera to identify the work you point it at.",
+                    "NSLocationWhenInUseUsageDescription": "Artroom uses it to collect works you identify at a museum."
                 }
             }
         },
