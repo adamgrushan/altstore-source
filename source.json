@@ -14,11 +14,20 @@
             "bundleIdentifier": "com.adamgrushan.artroom",
             "developerName": "Adam Grushan",
             "subtitle": "Curate a room of the art you love.",
-            "localizedDescription": "Curate a room of the art you love, and visit everyone else's.\n\nYour Artroom is a room of your own: one wall, hung with the art you love. You choose what goes on it and where it hangs.\n\n• Hang your art. Add works you like or collect, from more than 700,000 at 590 museums.\n• Arrange it. Press and hold a work, then drag it around. Pick a wall color to go with it.\n• View at scale. See your works at their true size, side by side on a gallery wall.\n• Write your interpretation. Say what you see in a work, and share it or keep it to yourself.\n• Visit other Artrooms. Follow people, and see what they like, collect and write.\n\nCollecting is one part of curating. When you're at a museum, identify a work with your camera. If it hangs there, you collect it: it gets a red dot, and your photo goes behind it. Then hang it in your Artroom, if you like.\n\nYou'll need to create an account.",
+            "localizedDescription": "Collect works at museums you visit.\nDiscover artists around the world.\nCurate a room of art you love.\n\nCOLLECT\nPoint your camera at a work and Artroom tells you what it is. If you're at the museum where it hangs, it joins your Collection. It gets a red dot, which means you were there. Your photo goes behind it.\n\nDISCOVER\nExplore more than 700,000 works at 590 museums. See an artist's works from different museums on one page. Visit other people's Artrooms, and follow them to see what they collect, like and write.\n\nCURATE\nYour Artroom is a room of your own, hung with the art you love. It's one wall, and you decide what goes on it. Hang works you've collected and works you like. Move them around until they look right together, and pick the wall color. Write your interpretation of a work. Then view your wall at scale, with every work at its true size.\n\nEvery Artroom starts with an empty wall. What will you hang first?",
             "iconURL": "https://raw.githubusercontent.com/adamgrushan/altstore-source/main/artroom/icon.png",
             "tintColor": "#D0342C",
             "category": "entertainment",
             "versions": [
+                {
+                    "version": "0.3",
+                    "buildVersion": "3",
+                    "date": "2026-12-30",
+                    "size": 1154611059,
+                    "downloadURL": "https://github.com/adamgrushan/altstore-source/releases/download/artroom-v0.3/Artroom.ipa",
+                    "localizedDescription": "• Open the camera from the Lock Screen, Control Center or Siri, with the new Identify Art widget and control\n• Scan identifies works sooner once you're holding still\n• Identify works with your iPhone held sideways\n• Tap the camera to focus\n• Save to Photos, a new setting, adds a photo of each work you identify to your photo library\n• A tall work and its whole label now fit on the screen\n• Your photo of a work opens full screen as smoothly as the work does, even on a quick tap\n• Press and hold the work, not your photo, to view it at scale\n• Other people's photos of a work show as soon as it opens\n• Tap anywhere on an artist's row in Explore to open their page\n• Titles stay still when you switch tabs on iOS 26\n• No more gray band above the art when Reduce Transparency is on",
+                    "minOSVersion": "26.0"
+                },
                 {
                     "version": "0.2",
                     "buildVersion": "2",
@@ -42,7 +51,8 @@
                 "entitlements": [],
                 "privacy": {
                     "NSCameraUsageDescription": "Artroom uses the camera to identify the work you point it at.",
-                    "NSLocationWhenInUseUsageDescription": "Artroom uses it to collect works you identify at a museum."
+                    "NSLocationWhenInUseUsageDescription": "Artroom uses it to collect works you identify at a museum.",
+                    "NSPhotoLibraryAddUsageDescription": "Artroom uses it to save a photo of each work you identify."
                 }
             }
         },
